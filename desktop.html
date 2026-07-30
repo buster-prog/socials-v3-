@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buster's webpage!</title>
+</head>
+<script>
+function openPopup() {
+    document.getElementById('popup').style.display = 'flex';
+}
+
+function closePopup() {
+    document.getElementById('popup').style.display = 'none';
+}
+</script>
+<body>
+    <div class="banner-box" onclick="openPopup()">
+        <img src="sprites/mainpage/banner1.png" alt="Banner Image">
+    </div>
+
+    <div id="popup" class="popup1">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <img src="096.webp">
+        </div>
+    </div>
+</body>
+<head>
+<style>
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 30px;
+    margin: 0;
+
+    background-image: url('sprites/mainpage/background1.gif');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.banner-box {
+    padding: 4px;
+    background: #fcfcfc;
+    border: 1px solid #ffffff;
+    border-radius: 36px;
+
+    width: fit-content;
+    height: fit-content;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.banner-box:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.banner-box img {
+    display: block;
+    width: 100%;
+    max-width: 1080px;
+    height: auto;
+
+    border-radius: 36px;
+    cursor: pointer;
+}
+
+.banner-box img:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.popup1 {
+    display: none; 
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.6);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.popup-content {
+    width: min(420px, 90vw);
+    padding: 24px;
+
+    background: #000000;
+    color: #e6edf3;
+
+    border: 1px solid #f7fbff;
+    border-radius: 18px;
+
+    box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+
+    font-size: 28px;
+    cursor: pointer;
+    color: #9da7b3;
+}
+
+.close-btn:hover {
+    color: white;
+}
+</style>
+</head>
+</html>
